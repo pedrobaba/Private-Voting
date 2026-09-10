@@ -1,0 +1,36 @@
+G£ô cofhe-hardhat-plugin :: mocks deployed
+
+GÜá NOTE: When using mocks, FHE operations (eg FHE.add / FHE.mul) report a higher gas price due to additional on-chain mocking logic. Deploy your contracts on a testnet chain to check the true gas costs.
+(Disable this warning by setting 'cofhe.gasWarning: false' in your hardhat config)
+
+
+
+  CampaignFactory
+    G£ö creates and indexes campaigns for their creator (65ms)
+    G£ö rejects an empty campaign name (41ms)
+
+  PrivateVoting
+    G£ö should create the election correctly
+    G£ö should add candidates
+    G£ö should restrict campaign management to the creator
+    G£ö should reject candidates after voting closes
+    G£ö should allow a user to vote (48ms)
+    G£ö should prevent a user from voting twice
+    G£ö should prevent voting after the election is closed
+    G£ö should reject an invalid candidate
+    G£ö should expose the encrypted vote count handle
+    1) should decrypt the vote count handle to the expected plaintext
+
+
+  11 passing (399ms)
+  1 failing
+
+  1) PrivateVoting
+       should decrypt the vote count handle to the expected plaintext:
+     TypeError: hardhat_1.default.cofhe.getPlaintext is not a function
+      at Context.<anonymous> (test\PrivateVoting.ts:129:46)
+
+
+
+
+
